@@ -6,7 +6,9 @@ Interesting approach to introduce CSS into this .md by using SVGs [foreignObject
 
 My name is Marco 👋 
 
-I mostly do [ABAP](https://se38.myspreadshop.de/abaps+not+dead-A5d82e004b264a16d3e4142ed?productType=812) development in my regular job but love spending my free time on OSS, Web Development and lots of other interesting things and technologies. I also enjoy code reviews as well as talking about code and how to improve on it, so don't be afraid to message me. 🎤🐛 I'm open for any kind of feedback and always willing to learn & improve.
+I mostly do [ABAP](https://se38.myspreadshop.de/abaps+not+dead-A5d82e004b264a16d3e4142ed?productType=812) development in my regular job but love spending my free time on OSS, Web Development and lots of other interesting things and technologies. I also enjoy code reviews as well as talking about code and how to improve on it, so don't be afraid to message me. 🎤🐛 
+
+I'm open for any kind of feedback and always willing to learn & improve.
 
 <br>
 
@@ -14,16 +16,10 @@ I mostly do [ABAP](https://se38.myspreadshop.de/abaps+not+dead-A5d82e004b264a16d
 [![Twitter](https://img.shields.io/badge/Twitter-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/Wridgeu)
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5)](https://linkedin.com/in/dev-marco-beier/)
 [![SAP Community](https://img.shields.io/badge/Community-0C7ECF?style=flat&logo=SAP&logoColor=darkblue)](https://profile.sap.com/profile/id9048550071c9992e02ec40153ae8e09d5d40bf1a22213884371245745ee5e2a5)
+[🐻](https://wridgeu.com/)
 
 <hr />
 
-<details>
-  <summary><b>GitHub Statistics</b></summary>
-  <br>
-  <div>
-    <img height="200px" src="https://github-readme-stats.vercel.app/api?username=wridgeu&show_icons=truetheme=great-gatsby&count_private=true&theme=dark&custom_title=Stats" />
-  </div>
-</details>
 <details>
   <summary>📄 <a href="https://github.com/wridgeu/wridgeu.github.io/wiki">UI5 Wiki</a> (old notes from deep diving into UI5, ~2020-2021)</summary>
   <div>
