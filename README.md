@@ -6,9 +6,7 @@ Interesting approach to introduce CSS into this .md by using SVGs [foreignObject
 
 My name is Marco 👋 
 
-I mostly do [ABAP](https://se38.myspreadshop.de/abaps+not+dead-A5d82e004b264a16d3e4142ed?productType=812) development in my regular job but love spending my free time on OSS, Web Development and lots of other interesting things and technologies. I also enjoy code reviews as well as talking about code and how to improve on it, so don't be afraid to message me. 🎤🐛 I'm open for any kind of feedback and always willing to learn & improve. Even more so since I'm mostly self-taught in basically everything I do. 😶‍🌫️
-
-I also love helping and teaching others, that is ... as far as I can. ☺️
+I mostly do [ABAP](https://se38.myspreadshop.de/abaps+not+dead-A5d82e004b264a16d3e4142ed?productType=812) development in my regular job but love spending my free time on OSS, Web Development and lots of other interesting things and technologies. I also enjoy code reviews as well as talking about code and how to improve on it, so don't be afraid to message me. 🎤🐛 I'm open for any kind of feedback and always willing to learn & improve.
 
 <br>
 
